@@ -1,0 +1,4 @@
+reportlab
+sv-ttk
+tkcalendar
+requests
